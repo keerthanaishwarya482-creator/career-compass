@@ -7,7 +7,7 @@
 - [ ] Phase 5 — Skill assessments
 - [ ] Phase 6 — Learning roadmaps + progress
 - [ ] Phase 7 — Mock interviews
-- [ ] Phase 8 — Jobs (source pending user answer; default: admin-verified listings)
+- [ ] Phase 8 — Jobs (admin-verified listings with real employer links)
 - [ ] Phase 9 — Counselling + counsellor workspace
 - [ ] Phase 10 — Admin control centre
 - [ ] Phase 11 — Notifications, testing, publish
