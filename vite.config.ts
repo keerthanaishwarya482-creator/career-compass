@@ -15,4 +15,22 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  vite: {
+    // Pre-bundle UI libraries at startup so the dev server never re-optimizes mid-session,
+    // which loads a second copy of React in an open preview and blanks the page.
+    optimizeDeps: {
+      include: [
+        "@radix-ui/react-checkbox",
+        "@radix-ui/react-dialog",
+        "@radix-ui/react-tabs",
+        "@radix-ui/react-select",
+        "@radix-ui/react-progress",
+        "@radix-ui/react-dropdown-menu",
+        "@radix-ui/react-popover",
+        "@radix-ui/react-tooltip",
+        "sonner",
+        "recharts",
+      ],
+    },
+  },
 });
