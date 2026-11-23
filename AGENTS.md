@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Architecture and build phases live in `docs/ARCHITECTURE.md`; update it when structure changes. Why: the user follows a phase-by-phase plan.
+- Landing content (features, career paths, resources, sample testimonials) lives in `src/lib/landing-content.ts`; section components only render it. Why: copy changes stay in one place.
+- Colors, gradients, shadows and fonts are tokens in `src/styles.css`; components use semantic utilities and button variants (`hero`, `soft`, `inverse`). Why: consistent theming.
+- Roles go in a separate `user_roles` table checked via a security-definer `has_role()`; never on profiles. Why: prevents privilege escalation.
+- Server logic uses `createServerFn` in `src/server/*.functions.ts` with zod validation; AI calls go through the Lovable AI gateway server-side only. Why: keys stay off the client.
