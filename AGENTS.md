@@ -32,7 +32,9 @@ use the editor.
 ## Project rules
 
 - Architecture and build phases live in `docs/ARCHITECTURE.md`; update it when structure changes. Why: the user follows a phase-by-phase plan.
-- Landing content (features, career paths, resources, sample testimonials) lives in `src/lib/landing-content.ts`; section components only render it. Why: copy changes stay in one place.
+- Landing content (features, resources, sample testimonials) lives in `src/lib/landing-content.ts`; career roadmaps (stages, topics, video classes, projects) live in `src/lib/roadmaps.ts` and feed both the landing cards and `/careers/$slug`. Why: content changes stay in one place.
+- Roadmap video classes must be real YouTube IDs verified to exist and allow embedding before adding them. Why: no broken or invented content.
+- Roadmap progress is stored in localStorage via `useRoadmapProgress` until accounts exist; move it to the database in the auth phase. Why: learners can track progress before sign-in ships.
 - Colors, gradients, shadows and fonts are tokens in `src/styles.css`; components use semantic utilities and button variants (`hero`, `soft`, `inverse`). Why: consistent theming.
 - Roles go in a separate `user_roles` table checked via a security-definer `has_role()`; never on profiles. Why: prevents privilege escalation.
 - Server logic uses `createServerFn` in `src/server/*.functions.ts` with zod validation; AI calls go through the Lovable AI gateway server-side only. Why: keys stay off the client.

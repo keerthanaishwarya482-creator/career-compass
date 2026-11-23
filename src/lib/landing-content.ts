@@ -89,24 +89,6 @@ export const STEPS = [
   },
 ];
 
-export type CareerPath = {
-  title: string;
-  skills: string[];
-  duration: string;
-  stages: number;
-};
-
-export const CAREER_PATHS: CareerPath[] = [
-  { title: "MERN Stack Developer", skills: ["JavaScript", "React", "Node.js", "MongoDB"], duration: "6–9 months", stages: 6 },
-  { title: "Python Developer", skills: ["Python", "Django", "REST APIs", "SQL"], duration: "5–8 months", stages: 5 },
-  { title: "Data Analyst", skills: ["Excel", "SQL", "Python", "Power BI"], duration: "4–6 months", stages: 5 },
-  { title: "UI/UX Designer", skills: ["Figma", "User research", "Prototyping", "Design systems"], duration: "4–7 months", stages: 5 },
-  { title: "Cybersecurity Analyst", skills: ["Networking", "Linux", "SIEM", "Threat analysis"], duration: "8–12 months", stages: 6 },
-  { title: "Java Developer", skills: ["Core Java", "Spring Boot", "Hibernate", "SQL"], duration: "6–9 months", stages: 6 },
-  { title: "Cloud Engineer", skills: ["Linux", "AWS / Azure", "Docker", "Terraform"], duration: "7–10 months", stages: 6 },
-  { title: "AI/ML Engineer", skills: ["Python", "Statistics", "Scikit-learn", "PyTorch"], duration: "9–12 months", stages: 7 },
-];
-
 export const RESOURCES = [
   {
     name: "NPTEL",

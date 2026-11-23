@@ -31,6 +31,7 @@ src/
 ├── routes/                       # Every file = a page (file-based routing)
 │   ├── __root.tsx                # HTML shell, fonts, global providers
 │   ├── index.tsx                 # Landing page            (Phase 1 ✓)
+│   ├── careers.$slug.tsx         # Roadmap: video classes, topics, projects (✓, progress on device)
 │   ├── auth.tsx                  # Sign in / sign up       (Phase 2)
 │   ├── reset-password.tsx        # Password reset          (Phase 2)
 │   ├── _authenticated.tsx        # Guard: must be signed in
